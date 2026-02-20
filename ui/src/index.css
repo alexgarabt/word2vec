@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+    --color-background: var(--color-zinc-950);
+    --color-foreground: var(--color-zinc-100);
+    --color-muted: var(--color-zinc-800);
+    --color-muted-foreground: var(--color-zinc-400);
+    --color-accent: var(--color-violet-500);
+    --color-accent-foreground: var(--color-violet-50);
+    --color-border: var(--color-zinc-800);
+    --color-card: var(--color-zinc-900);
+    --color-card-foreground: var(--color-zinc-100);
+    --color-destructive: var(--color-red-500);
+    --color-ring: var(--color-violet-500);
+    --radius: 0.5rem;
+}
